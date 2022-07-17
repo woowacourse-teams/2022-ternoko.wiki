@@ -4,6 +4,8 @@
 
 왜 그렇게 했는지, 배경을 설명드릴게요. 
 
+<br>
+
 ## 현재 터놓고 팀 상황 🤔
 
 저희 팀은 아래와 같은 상황에 놓여 있었어요. 
@@ -14,6 +16,8 @@
 - 누가 어떤 작업 내역을 진행했는지 추적이 필요함
 - `깃도 서툰 상태`
 
+<br>
+
 ## 종합적으로, 모두가 깃 연습이 필요하다는 결론을 내렸어요. 
 
 그리고 어떤 전략을 취해야 할 지 레퍼런스를 찾아보았는데,  대표적으로 Git flow 와 Github flow 가 눈에 들어왔어요. 
@@ -21,6 +25,8 @@
 `Git flow 전략` 은 Branch 를 여러개 (main, dev, release,  hotfix, feature 나눠서 ) 형상관리를 하는 것이었고
 
 `Github flow 전략` 은 `최소` Branch 를 사용하지만, 코드의 안정성을 위해 PR 이 추가된 형태이었어요.
+
+<br>
 
 ## 터놓고 Git Branch 전략 구축 과정 - 🗣
 
@@ -32,6 +38,9 @@
 
 ---
 
+<br>
+
+
 ## 터놓고 Git Branch 전략✨
 
 - Feature, Develop, main Branch  3개로 운영돼요.
@@ -40,5 +49,5 @@
 - review 가 완료되면 Develop에 `Squash and merge` 를 해요.
 - 배포가 필요한 시점에는 Develop 을 `Main` 에 merge 해요.
 
-![스크린샷 2022-07-17 오후 5 06 25](https://user-images.githubusercontent.com/26570275/179389622-b1ee2ff4-fb44-4cb1-8354-8aab2ec9826f.png)
+> ![스크린샷 2022-07-17 오후 5 06 25](https://user-images.githubusercontent.com/26570275/179389622-b1ee2ff4-fb44-4cb1-8354-8aab2ec9826f.png)
 
