@@ -49,12 +49,15 @@
 - review 가 완료되면 Develop에 `Squash and merge` 를 해요.
 - 배포가 필요한 시점에는 Develop 을 `Main` 에 `Create Commit Merge` 를 해요. 
 
-이렇게 터놓코 팀의 소중한 코드를 관리하고 있습니다. ♥️
 <br>
 
 > ![스크린샷 2022-07-17 오후 5 06 25](https://user-images.githubusercontent.com/26570275/179389622-b1ee2ff4-fb44-4cb1-8354-8aab2ec9826f.png)
 
+<br>
+
+# 이렇게 터놓코 팀의 소중한 코드를 관리하고 있습니다. ♥️
+
 
 ## 참고 자료
 
--[커밋 히스토리를 예쁘게 단장하자](https://evan-moon.github.io/2019/08/30/commit-history-merge-strategy/)
+- [커밋 히스토리를 예쁘게 단장하자](https://evan-moon.github.io/2019/08/30/commit-history-merge-strategy/)
