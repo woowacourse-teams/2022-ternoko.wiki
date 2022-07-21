@@ -12,4 +12,4 @@
 
 
 ## 문제 해결도 터놓고 😉
-- [CORS 설정시 Location Header 접근 못하는 문제 해결방법](https://github.com/woowacourse-teams/2022-ternoko/wiki/CORS-%EC%84%A4%EC%A0%95%EC%8B%9C-Location-Header-%EC%A0%91%EA%B7%BC-%EB%AA%BB%ED%95%98%EB%8A%94-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0%EB%B0%A9%EB%B2%95)
+- [BE 트러블 슈팅 기록지](https://github.com/woowacourse-teams/2022-ternoko/wiki/%ED%84%B0%EB%86%93%EA%B3%A0-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85-%EA%B8%B0%EB%A1%9D%EC%A7%80)
