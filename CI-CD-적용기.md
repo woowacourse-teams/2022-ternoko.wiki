@@ -1,5 +1,3 @@
-# CI/CD 자료
-
 # 현재 전체 플로우
 <img width="755" alt="스크린샷 2022-07-25 오후 5 50 52" src="https://user-images.githubusercontent.com/43205258/180737468-5c42ca7b-47e2-4831-8c88-97a80eba2c68.png">
 
