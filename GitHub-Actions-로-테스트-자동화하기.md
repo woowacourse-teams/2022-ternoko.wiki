@@ -41,14 +41,11 @@
 
 ### Action plan 설명 
 
-```xml
-# Action명
-name: 터놓고 백엔드 CI 테스트 자동화 ## 자동화 돌리는 
+```yml
+name: 터놓고 백엔드 CI 테스트 자동화 # Action명을 적습니다! CI 돌아갈 때 표시 될 내용이에요. 
 
-# on 은 이벤트 감지 명령어
-# 아래 명령어는 PUSH, PR 요청에 대해서 이벤트를 감지한다.
-on:
-  push:  # main, feat, develop 브랜치에  PUSH event 가 일어났을때
+on:# on 은 이벤트 감지 명령어
+  push:  # main, feat/*, fix/*, refactor/*, develop 브랜치에  PUSH event 가 일어났을 때 작업을 실행시킵니다.
     branches:
       - main
       - feat/*
@@ -56,7 +53,7 @@ on:
       - refactor/*
       - develop
     paths: 'backend/**' # backend dir 하위에 변경 지점이 있어야한다.
-  pull_request:  # main, feat, develop 브랜치에  PR event 가 일어났을때
+  pull_request:  # PR event 가 일어났을때
     branches:
       - main
       - feat/*
@@ -65,20 +62,18 @@ on:
       - develop
     paths: 'backend/**'
 
-defaults:
+defaults: # 기본 경로를 지정합니다. 
   run:
     working-directory: backend
 
-# 어떤 작업을 수행할 것인지 명시하는 곳
-# 실질적인 github action을 설정한다.
-jobs:
-  build:
-    runs-on: ubuntu-latest # 가상 머신 OS 설정
-    steps:
-      - name: 리포지토리를 가져옵니다
-        uses: actions/checkout@v3
-        with:
-          token: ${{ secrets.SUBMODULE_TOKEN }}
+jobs: # 어떤 작업을 수행할 것인지 적어둡니다.
+  build: # 빌드를 할 건데요.
+    runs-on: ubuntu-latest # ubuntu 위에서 빌드하라고 설정
+    steps: # 앞으로 아래에 명시한 순서대로 실행시키는 것을 강제합니다.
+      - name: 리포지토리를 가져옵니다  # CI 돌아갈 때 어떤 것을 수행하는지 표시되어요. 
+        uses: actions/checkout@v3 # 새로운 작업 브런치 만들어서 진행 @v3 는 버전을 의미
+        with: # 현재 작업을 실행하기 전 함께 해야하는 행위를 명시합니다. 
+          token: ${{ secrets.SUBMODULE_TOKEN }} # 저희 팀은 서브모듈을 사용해서, 서브모듈에 접근할 수 있는 엑세스 토큰을 만들어뒀어요.
           submodules: recursive
 
       - name: JDK 11을 설치합니다
@@ -95,7 +90,7 @@ jobs:
         
       - name: 테스트 결과를 PR에 코멘트로 등록합니다
         uses: EnricoMi/publish-unit-test-result-action@v1
-        if: always()
+        if: always() # 테스트가 돌아가도 등록하고, 안돌아가도 등록!
         with:
           files: '**/build/test-results/test/TEST-*.xml'
 
@@ -132,9 +127,9 @@ jobs:
         - name: Grant execute permission for gradlew
           run: chmod +x gradlew # 권한 부여
           
-        - name: Checkstyle with Gradle # 코딩 컨벤션 확인 
-          run: ./gradlew checkstyleMain
-          
+        - name: Checkstyle with Gradle 
+          run: ./gradlew checkstyleMain # 코딩 컨벤션 확인 
+
         - name: 테스트 결과를 PR에 코멘트로 등록합니다
           uses: EnricoMi/publish-unit-test-result-action@v1
           if: always()
