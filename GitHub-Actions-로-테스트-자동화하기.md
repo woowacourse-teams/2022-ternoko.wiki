@@ -41,7 +41,7 @@
 
 ### Action plan 설명 
 
-```Java
+```xml
 # Action명
 name: 터놓고 백엔드 CI 테스트 자동화 ## 자동화 돌리는 
 
