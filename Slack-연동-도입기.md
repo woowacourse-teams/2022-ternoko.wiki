@@ -1,4 +1,4 @@
-# 터놓고의 Slack 연동 도입기 [노션으로 보기](https://necessary-sundial-178.notion.site/Slack-2c182ce2d2524acb96617f86a379aee6)
+# 터놓고의 Slack 연동 도입기 ([노션으로 보기](https://necessary-sundial-178.notion.site/Slack-2c182ce2d2524acb96617f86a379aee6))
 
 ## Why Slack?
 
