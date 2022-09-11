@@ -13,10 +13,10 @@
 
 > OAuth는 비밀번호 제공 없이 타 웹사이트의 자신의 정보에 대한 접근 권한을 부여할 수 있는 수단이며 개방형 표준이다.
 >
-[[자세히 보기]()]
+[[자세히 보기](https://necessary-sundial-178.notion.site/OAuth-82b99a0e67b94eeab18632e0be6d2d56)]
 
 ## OAuth in 터놓고
-[[자세히 보기]()]
+[[자세히 보기](https://necessary-sundial-178.notion.site/Slack-OAuth-in-11ea6c1d586b473696831a3c684f2380)]
 ## What is OpenID?
 
 OAuth를 도입하면서 우테코 크루인 리차드와 대화를 나누면서 발견한 개념이었다. 
@@ -35,13 +35,13 @@ OAuth를 도입하면서 우테코 크루인 리차드와 대화를 나누면서
 > Open ID 또한 인증을 위한 표준 프로토콜이며 HTTP를 사용한다는 부분에서 OAuth와 유사하다. (Open ID는 OAuth 2.0 기반 확장 인증 방식 표준)
 > 
 
-[[[자세히 보기]()]
+[[[자세히 보기](https://necessary-sundial-178.notion.site/OAuth-82b99a0e67b94eeab18632e0be6d2d56)]
 
 ## OpenID in 터놓고
 
 기본적인 구성은 OAuth 연동과 비슷하나 사용하는 URL, Scope, Token의 차이가 존재한다. 
 
-[[[자세히 보기]()]
+[[[자세히 보기](https://necessary-sundial-178.notion.site/Slack-OpenID-in-1891e98e7b4b4085afe0e329aa9ca885)]
 
 ## What is SSL?
 
