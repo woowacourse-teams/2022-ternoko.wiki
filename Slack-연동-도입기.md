@@ -35,16 +35,17 @@ OAuth를 도입하면서 우테코 크루인 리차드와 대화를 나누면서
 > Open ID 또한 인증을 위한 표준 프로토콜이며 HTTP를 사용한다는 부분에서 OAuth와 유사하다. (Open ID는 OAuth 2.0 기반 확장 인증 방식 표준)
 > 
 
-[[[자세히 보기](https://necessary-sundial-178.notion.site/OAuth-82b99a0e67b94eeab18632e0be6d2d56)]
+[[자세히 보기](https://necessary-sundial-178.notion.site/OAuth-82b99a0e67b94eeab18632e0be6d2d56)]
 
 ## OpenID in 터놓고
 
 기본적인 구성은 OAuth 연동과 비슷하나 사용하는 URL, Scope, Token의 차이가 존재한다. 
 
-[[[자세히 보기](https://necessary-sundial-178.notion.site/Slack-OpenID-in-1891e98e7b4b4085afe0e329aa9ca885)]
+[[자세히 보기](https://necessary-sundial-178.notion.site/Slack-OpenID-in-1891e98e7b4b4085afe0e329aa9ca885)]
 
 ## What is SSL?
 
 Slack 소셜 로그인 기능을 구현하다보면 자연스럽게 마주하게된 개념이다.
 
 Slack OAuth/OpenID 연동 과정에서 임시 발급 코드를 받는 RedirectURL을 등록하는 과정에서 해당 주소가 HTTPS로 등록되어있어야했다. 이 과정에서 SSL이란 키워드에 대해 학습하게 되었다.
+[[자세히 보기](https://necessary-sundial-178.notion.site/HTTPS-SSL-ffe3daf44e6f485295515522d5538aaa)]
