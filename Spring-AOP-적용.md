@@ -66,3 +66,19 @@ public class MemberTypeCache {
 AOP 기능에 적용되어 사용 중이며 Context나 Session의 범위에 사용은 불필요하여 각각의 HTTP 요청마다 생성하여 비교하도록 @RequestScope를 사용하여 구현하였다.
 
 [🍀 @RequestScope](https://necessary-sundial-178.notion.site/Spring-RequestScope-942e885139cb454297ef2d164914645e)
+
+## Slack Alarm도 AOP 적용하자.
+
+기존 Event를 사용하여 구현했던 Slack 알람 기능을 AOP를 적용하도록 수정하였다.
+
+**목적**
+
+1. Event에 대한 정확한 지식 없이 적용
+2. Event로 인한 테스트 코드 증가 
+3.  기존 요구사항 충족
+    - 면담 예약에 관련된 작업(생성, 수정, 삭제, 취소)을 할 때 Slack을 통해 알람을 보낸다.
+    - 면담 예약하는 비즈니스 로직은 Slack으로 인한 서비스 장애가 발생하면 안된다.
+
+이런 이유로 Event로 사용했던 코드를 걷어내고 AOP로 적용하여 프로젝트를 개선했다.
+
+[🍀 Slack 알람 AOP 적용](https://necessary-sundial-178.notion.site/Slack-AOP-e1f92e70247a4a309d9643f143f3b1bd)
