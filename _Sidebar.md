@@ -12,4 +12,5 @@
 
 
 ## 문제 해결도 터놓고 😉
+- [BE 터놓고 Docs](https://necessary-sundial-178.notion.site/Docs-72b6b554a57640c48db4c4ff7bd2171b)
 - [BE 트러블 슈팅 기록지](https://github.com/woowacourse-teams/2022-ternoko/wiki/%ED%84%B0%EB%86%93%EA%B3%A0-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85-%EA%B8%B0%EB%A1%9D%EC%A7%80)
